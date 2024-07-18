@@ -43,6 +43,6 @@ Using one of the two methods above, you have installed Trainer Studio to train y
 
 ![image](https://github.com/user-attachments/assets/d36dae04-b31b-4891-abab-402d938a741d)
 
-**Solution**: You don't need to worry about it, click ok and start it from the start menu or desktop.\
+**Solution**: You don't need to worry about it, click `OK` and start it from the start menu or desktop.\
 **Cause**: Ino installer did not start it as administrator.\
 **Status**: Not yet fixed.
