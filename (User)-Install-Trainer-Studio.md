@@ -36,7 +36,7 @@ Once you have completed the above steps, you can open Trainer Studio by opening 
 
 ![image](https://github.com/user-attachments/assets/80e91d05-ee08-4dea-ba8f-062e19049275)
 
-Using one of the two methods above, you have installed Trainer Studio to train your first model.
+Using one of the two methods above, you have installed Trainer Studio to [create your first project](https://github.com/Lithicsoft/Lithicsoft-Trainer-Studio/wiki/(User)-Manage-projects-and-create-your-first-project).
 
 ### Some common errors
 #### Error starting version manager from Ino installer.
