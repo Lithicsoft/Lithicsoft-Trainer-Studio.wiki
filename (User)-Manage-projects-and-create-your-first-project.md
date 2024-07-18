@@ -18,4 +18,6 @@ If you create a project in Python, Trainer Studio requires you to install conda 
 
 ![image](https://github.com/user-attachments/assets/e013d9c7-4d6f-4cae-81c5-5db1bd55eb05)
 
+The project will open immediately after you create it.
+
 So you've learned how to manage and create your projects.
