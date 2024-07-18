@@ -14,7 +14,7 @@ Click on the `Create new project` button to go to the project creation page, her
 
 Click `Create project` to start creating your project.
 
-If you create a project in Python, Trainer Studio requires you to install Conda according to the instructions here. If you have installed conda correctly it will bring up a cmd window, if asked press `Y` and `Enter`. Note, that you should not close the cmd window because it is installing the necessary components to train your model.
+If you create a project in Python, Trainer Studio requires you to install Conda according to the instructions [here](https://github.com/Lithicsoft/Lithicsoft-Trainer-Studio/wiki/(User)-Install-conda-for-Python-projects). If you have installed conda correctly it will bring up a cmd window if asked press `Y` and `Enter`. Note, that you should not close the cmd window because it is installing the necessary components to train your model.
 
 ![image](https://github.com/user-attachments/assets/e013d9c7-4d6f-4cae-81c5-5db1bd55eb05)
 
