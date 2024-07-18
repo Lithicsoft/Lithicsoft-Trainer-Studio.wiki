@@ -9,7 +9,7 @@ Click on the file below in the [list of releases](https://github.com/Lithicsoft/
 
 After downloading, you will receive a file named `Lithicsoft.Trainer.Studio.exe`, open and install it like a normal application.
 
-Once installed, open Trainer Studio from your start menu or desktop.\
+Once installed, you can open Trainer Studio from your start menu or desktop.\
 The application will require administrative rights to operate, so click `Yes` if asked.\
 When starting for the first time or having a daily version, it will display an update notification, ignore it by clicking `OK`:
 
@@ -28,7 +28,7 @@ Select your favorite version and download its zip file, for example, click on th
 
 ![image](https://github.com/user-attachments/assets/cffe91ca-bc87-4870-9f14-e32cb2165412)
 
-After downloading, you will have a file named after the version you selected, and extract its contents into any folder, for example, `D:/TrainerStudio`.
+After downloading, you will have a file named after the selected version, and extract its contents into any folder, for example, `D:/TrainerStudio`.
 
 ![image](https://github.com/user-attachments/assets/fee8414e-caa3-426e-ac7c-f7bdf43f8b7b)
 
@@ -36,5 +36,13 @@ Once you have completed the above steps, you can open Trainer Studio by opening 
 
 ![image](https://github.com/user-attachments/assets/80e91d05-ee08-4dea-ba8f-062e19049275)
 
-Using one of the two methods above, you have installed Trainer Studio to use to train your first model.
+Using one of the two methods above, you have installed Trainer Studio to train your first model.
 
+### Some common errors
+#### Error starting version manager from Ino installer.
+
+![image](https://github.com/user-attachments/assets/d36dae04-b31b-4891-abab-402d938a741d)
+
+**Solution**: You don't need to worry about it, click ok and start it from the start menu or desktop.\
+**Cause**: Ino installer did not start it as administrator.\
+**Status**: Not yet fixed.
