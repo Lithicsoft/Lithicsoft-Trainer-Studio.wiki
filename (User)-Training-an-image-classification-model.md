@@ -1,5 +1,5 @@
 An image classification model allows you to classify input images into labels. There are many applications with this type of model, such as garbage classification, animal classification, object classification, etc.\
-So try training such a model to apply in your application with minimal coding skills.
+So you can try training such a model to apply in your application with minimal coding skills.
 
 ## Creating a new project
 First, let's create an Image Classification project in Trainer Studio:
@@ -14,7 +14,7 @@ After creating the project, you will get the above window, now go to the `Prepar
 
 ## Prepare your training data
 ### Dataset file
-Prepare a zip file containing many folders, each folder corresponding to a label. Each folder/label contains many pictures related to it (e.g. dog pictures and cat pictures into 2 folders `dog` and `cat`).
+Could you prepare a zip file containing many folders, each folder corresponding to a label? Each folder/label contains many pictures related to it (e.g. dog pictures and cat pictures into 2 folders `dog` and `cat`).
 Overall your zip file will look like this:
 ```
 YourZipFile.zip
@@ -56,7 +56,7 @@ Note, that if your data is in the required structure, you can go to the next ste
 ![image](https://github.com/user-attachments/assets/11b0f9b7-7877-4bcc-aaa9-9fad0c311923)
 
 ## Train your model
-After completing the data creation, `Ready for train your model` will be notified and the `Train` button will become active, now make sure everything is okay before clicking it. When the `Train` button is pressed, the application will temporarily become unresponsive until the job is completed:
+After completing the data creation, `Ready for train your model` will be notified and the `Train` button will become active on the `Train the model` tab, now make sure everything is okay before clicking it. When the `Train` button is pressed, the application will temporarily become unresponsive until the job is completed:
 
 ![image](https://github.com/user-attachments/assets/660e6b36-382a-4462-ad4d-71cae29603b4)
 
@@ -110,4 +110,4 @@ To use in your c# applications you need to install some required packages via Nu
 + Microsoft.ML
 + Microsoft.ML.ImageAnalytics
 
-So you've finished training an image classification model without any coding or artificial intelligence knowledge. However, you will have to have a little coding knowledge to use it in your application.
+So you've finished training an image classification model without coding or artificial intelligence knowledge. However, you will have to have a little coding knowledge to use it in your application.
